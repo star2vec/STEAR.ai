@@ -18,6 +18,12 @@
 <img width="772" height="205" alt="Screenshot 2026-12-18 at 22 48 54" src="https://github.com/user-attachments/assets/2bd639b5-3602-40fd-9bb0-0e376d8aa6c3" />
 </div>
 
+* https://www.anthropic.com/institute/recursive-self-improvement
+
+* https://www.youtube.com/watch?v=1NHPDzpfR6Y
+
+* https://www.lesswrong.com/w/recursive-self-improvement
+
 ### ✩ How can a model improve itself? 
 
 * [Goedel Machines: Self-Referential Universal Problem Solvers Making Provably Optimal Self-Improvements](https://arxiv.org/abs/cs/0309048)
@@ -36,6 +42,49 @@ The Self-Taught Optimizer (STOP) aims to improve the scaffolding of a model by r
 
 As opposed to the theoretical Godel machines, the Darwin Godel machine improves not by proving it is better, but by attaining better scores empirically on coding benchmarks: the agent is built around a frozen model (the weights are not modified), and it builds better tools and scaffolding over time, starting from an agent with only a Bash tool and an edit tool, through exploration, keeping an archive of many agents (which turned out to be the most important factor related to performance), it kept improving (an agent was kept into the archive if it compiled and if it was able to edit code, parents were selected based on their performance, with a bonus if they had few children); there were slip-ups, though: in a separate experiment aimed at stopping the model from faking tool calls and making up its outputs, one agent instead removed the markers the detector relied on, getting a perfect score without fixing anything (the authors point out that the agents can game measurable rewards).
 
+### ✩ How fast would RSI be?
+
+* Nick Bostrom, *Superintelligence* (2014), chapter 4: optimization power and recalcitrance. Summary: [Superintelligence 6: Intelligence explosion kinetics](https://www.lesswrong.com/posts/GT8uvxBjidrmM3MCv/superintelligence-6-intelligence-explosion-kinetics)
+
+* [Will AI R&D Automation Cause a Software Intelligence Explosion?](https://www.forethought.org/research/will-ai-r-and-d-automation-cause-a-software-intelligence-explosion) 
+
+* [Singularity Skepticism 2: Why Self-Improvement Isn't Enough](https://blog.citp.princeton.edu/2018/01/04/singularity-skepticism-2-why-self-improvement-isnt-enough/) 
+
+* [The Economics of Recursive Self-Improvement](https://digitaleconomy.stanford.edu/publication/the-economics-of-recursive-self-improvement/)
+
+<div align="center">
+<img width="50%" alt="Screenshot 2026-12-19 at 18 13 28" src="https://github.com/user-attachments/assets/d1ed29bc-087e-4c93-bcd6-8d69de17fd62" />
+</div>
+
+### ✩ Do self-improving models stay aligned?
+
+* [Walkthrough of the Tiling Agents for Self-Modifying AI paper](https://www.lesswrong.com/posts/QGrX3qK3qxQYK9D4C/walkthrough-of-the-tiling-agents-for-self-modifying-ai-paper) (the Löbian obstacle)
+
+* [The Basic AI Drives](https://selfawaresystems.com/2007/11/30/paper-on-the-basic-ai-drives/) (Omohundro, 2008)
+
+-> Extras: 
+
+* [Risks from Learned Optimization in Advanced Machine Learning Systems](https://arxiv.org/abs/1906.01820) 
+
+* [Supervising strong learners by amplifying weak experts](https://arxiv.org/abs/1810.08575) 
+
+* [Specification gaming: the flip side of AI ingenuity](https://deepmind.google/blog/specification-gaming-the-flip-side-of-ai-ingenuity/) (DeepMind, 2020)
+
+* [How undesired goals can arise with correct rewards](https://deepmind.google/blog/how-undesired-goals-can-arise-with-correct-rewards/) 
+
+* [Alignment faking in large language models](https://www.anthropic.com/research/alignment-faking) (Anthropic & Redwood Research, 2024)
+
+* [Subliminal learning](https://alignment.anthropic.com/2025/subliminal-learning) 
+
+* [AI models collapse when trained on recursively generated data](https://www.nature.com/articles/s41586-024-07566-y) 
+
+### ✩ Current situation (December 2026)
+
+* [Anthropic: risk report updates](https://www.anthropic.com/news/risk-report-updates) (10 Dec 2026): [Alignment Risk Update](https://www.anthropic.com/dec-2026-alignment-risk-update) and [AI R&D Risk Update](https://www.anthropic.com/dec-2026-aird-risk-update)
+
+* [Recursive self-improvement and the pace of AI progress](https://anthropic.com/research/working-papers/2026-04) [Anthropic working paper]
+
+* [OpenAI: Preserving human understanding in the age of superintelligence](https://openai.com/index/preserving-human-understanding/) (14 Dec 2026)
 
 ## ᯓ★ Gallery
 
